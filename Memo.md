@@ -1,8 +1,10 @@
 - [whomwah/rqrcode](https://github.com/whomwah/rqrcode)
-- [Scalactic](https://www.scalactic.org/)
-- [ScalaTest](http://www.scalatest.org/)
 - [Write Scala in VS Code, Vim, Emacs, Atom and Sublime Text with Metals | The Scala Programming Language](https://www.scala-lang.org/2019/04/16/metals.html)
 - [Library Author Guide | Scala Documentation](https://docs.scala-lang.org/overviews/contributors/index.html)
 - [Scala Library Best Practices - MungingData](https://mungingdata.com/scala/library-best-practices/)
+- CI/CD
+  - [Scalactic](https://www.scalactic.org/)
+  - [ScalaTest](http://www.scalatest.org/)
+  - [specs2.org](https://etorreborre.github.io/specs2/)
 - Example packages
   - [playframework/playframework](https://github.com/playframework/playframework)
