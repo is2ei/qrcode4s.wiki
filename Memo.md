@@ -7,4 +7,5 @@
   - [ScalaTest](http://www.scalatest.org/)
   - [specs2.org](https://etorreborre.github.io/specs2/)
 - Example packages
+  - [ornicar/scalachess](https://github.com/ornicar/scalachess)
   - [playframework/playframework](https://github.com/playframework/playframework)
